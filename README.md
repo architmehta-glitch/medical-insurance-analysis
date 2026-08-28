@@ -13,9 +13,8 @@ Predictive analysis of 1,338 insurance records to identify risk factors for actu
 - Model R²: 0.75
 
 ## Files
-- `medical_insurance_analysis.Rmd` or `.ipynb` - Main analysis
-- `data/` - Dataset folder
-- `results/` - Visualizations
+- `medical-insurance-cost-actuarial-risk-analysis.ipynb` - Main analysis notebook (includes visualizations as embedded outputs)
+- `insurance.csv` - Dataset
 
 ## Kaggle Project
 https://www.kaggle.com/code/architmehta1908/medical-insurance-cost-dataset
